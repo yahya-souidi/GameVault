@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="85dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            app:srcCompat="@drawable/borderlands_symbole1" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/gamevault"
+            android:gravity="center"
+            android:textSize="50sp"
+            android:paddingRight="20dp"
+            android:textColor="@color/textcolorwhite"
+            />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/gameImage"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginVertical="20dp"
+        app:srcCompat="@drawable/borderlands_symbole1"></ImageView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Game Detail"
+            android:textColor="@color/textcolorwhite"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_weight="7"
+            android:layout_marginLeft="5dp"
+            ></TextView>
+
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="70dp"
+            android:layout_height="35dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="#FF9800"
+            android:text="Edit"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="70dp"
+            android:layout_height="35dp"
+            android:backgroundTint="#F44336"
+            android:layout_weight="1"
+            android:text="Delete"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/gameRateText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:padding="0.5dp"
+        android:text="../10"
+        android:textStyle="bold"
+        android:textColor="@color/textcolorwhite"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/gameGenreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Genre"
+        android:textSize="12sp"
+        android:padding="0.5dp"
+        android:textColor="@color/textcolorwhite"
+        android:layout_marginLeft="4dp"
+        android:layout_marginTop="4dp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/gameStatusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status"
+        android:textSize="12sp"
+        android:padding="0.5dp"
+        android:textStyle="bold"
+        android:layout_marginStart="4dp"
+        android:textColor="@color/textcolorwhite" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description :"
+        android:textColor="@color/red_2"
+        android:layout_marginLeft="4dp"
+        android:textStyle="bold"
+        android:layout_marginTop="15dp"
+        android:textSize="16.5sp"
+        ></TextView>
+    <TextView
+        android:id="@+id/gamedetailtext"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="fffffffffffffffddddddddddddddddddddddddddddddd"
+        android:textColor="@color/textcolorwhite">
+
+    </TextView>
+
+
+</LinearLayout>

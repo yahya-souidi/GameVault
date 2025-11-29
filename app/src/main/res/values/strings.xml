@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">GameVault</string>
+    <string name="gamevault">GameVault</string>
+    <string name="log_in">LOG IN</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="sign_up_here">Sign up here</string>
+    <string name="you_do_have_an_account">you do have an account?</string>
+    <string name="login_here">Login here</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="logout">logout</string>
+    <string name="your_games_your_world_keep_track_of_all_the_games_you_ve_played_and_loved">your games, your world! Keep track of all the games you\'ve played and loved</string>
+    <string name="addbutton">+</string>
+    <string name="add_game">ADD GAME</string>
+    <string name="modify_game">MODIFY GAME</string>
+    <string name="title">Title</string>
+    <string name="enter_game_title">Enter game title</string>
+    <string name="rate">Rate</string>
+    <string name="genre">Genre</string>
+    <string name="description">Description</string>
+    <string name="enter_description">Enter description</string>
+    <string name="game_image">Game Image</string>
+    <string name="select_image">Select Image</string>
+    <string-array name="rates">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="genres">
+        <item>Action</item>
+        <item>Adventure</item>
+        <item>RPG</item>
+        <item>Shooter</item>
+        <item>Sports</item>
+        <item>Racing</item>
+        <item>Horror</item>
+        <item>Strategy</item>
+        <item>Puzzle</item>
+        <item>Simulation</item>
+    </string-array>
+    <string-array name="game_status">
+        <item>Still Playing</item>
+        <item>Finished</item>
+        <item>Stopped</item>
+    </string-array>
+
+
+</resources>
