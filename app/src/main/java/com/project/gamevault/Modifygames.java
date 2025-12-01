@@ -112,6 +112,9 @@ public class Modifygames extends AppCompatActivity {
                         genre = spinnerGenre.getSelectedItem().toString();
                         status = spinnerStatus.getSelectedItem().toString();
                         img = encodeImageToBase64(imageUri);
+                        if (img==null){
+                            img=game.getImageUrl();
+                        }
                         updatedgame=new GamesModel(gameid,title,description,rate,genre,img,status,uid);
                         databaseReference.setValue(updatedgame)
                                 .addOnSuccessListener(aVoid -> {
